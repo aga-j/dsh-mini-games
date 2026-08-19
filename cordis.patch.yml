@@ -1,0 +1,6 @@
+# Bundle patch layer for dsh-mini-games.
+# Declared via package.json -> dsh.bundle.patch; `dsh plugin --profile web add`
+# appends this layer to the profile automatically (no manual YAML editing).
+- insert:
+    - id: mini-games
+      name: dsh-mini-games
