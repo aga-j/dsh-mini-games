@@ -1,6 +1,6 @@
 {
   "name": "dsh-mini-games",
-  "version": "0.1.1",
+  "version": "0.1.2",
   "description": "Pure-frontend mini-game collection for the DeepSeek Harness web details panel: guess-the-number, 2048, minesweeper. No host half, no backend.",
   "type": "module",
   "main": "index.js",

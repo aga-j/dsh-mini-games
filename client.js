@@ -241,10 +241,10 @@ window.__ModuleLoader__.load({
 					? el("p", { className: "dmg-2048-hint" }, "我随机想了一个 1–100 的数，来猜猜看。")
 					: null,
 				!won && last && last.hint === "大了"
-					? el("p", { className: "dmg-2048-hint" }, `提示：比 ${last.value} 大`)
+					? el("p", { className: "dmg-2048-hint" }, `提示：比 ${last.value} 小`)
 					: null,
 				!won && last && last.hint === "小了"
-					? el("p", { className: "dmg-2048-hint" }, `提示：比 ${last.value} 小`)
+					? el("p", { className: "dmg-2048-hint" }, `提示：比 ${last.value} 大`)
 					: null
 			);
 		}
